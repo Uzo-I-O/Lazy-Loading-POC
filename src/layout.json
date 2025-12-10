@@ -1,0 +1,48 @@
+{
+  "tabs": [
+    {
+      "id": "reports",
+      "label": "Reports",
+      "layout": [
+        { "component": "ReportChart" },
+        { "component": "UserGoals" }
+      ]
+    },
+    {
+      "id": "dashboard",
+      "label": "Dashboard",
+      "layout": [
+        { "component": "Dashboard", "props": { "type": "main" } }
+      ]
+    },
+    {
+      "id": "analytics",
+      "label": "Analytics",
+      "layout": [
+        { "component": "Analytics", "props": { "view": "detailed" } }
+      ]
+    },
+    {
+      "id": "profile",
+      "label": "Profile",
+      "layout": [
+        { "component": "Profile", "props": { "editable": true } }
+      ]
+    },
+    {
+      "id": "settings",
+      "label": "Settings",
+      "layout": [
+        { "component": "Settings", "props": { "section": "general" } }
+      ]
+    },
+    {
+      "id": "notifications",
+      "label": "Notifications",
+      "layout": [
+        { "component": "Notifications", "props": { "filter": "all" } }
+      ]
+    }
+  ]
+}
+
